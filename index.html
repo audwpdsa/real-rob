@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login to Roblox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="roblox-wordmark">
+        <svg viewBox="0 0 110 28" width="110" height="28" fill="#fff" aria-label="Roblox">
+          <path d="M4 3.5L22 8.2L17.3 25.5L-0.5 20.8L4 3.5ZM8.8 10.2L6.9 17.3L14 19.2L15.9 12.1L8.8 10.2Z"/>
+          <text x="27" y="21" font-family="Montserrat, Inter, Arial, sans-serif" font-weight="900" font-size="19" letter-spacing="0.5">BLOX</text>
+        </svg>
+      </div>
+      <nav class="nav-links">
+        <a href="#">Charts</a>
+        <a href="#">Marketplace</a>
+        <a href="#">Create</a>
+        <a href="#">Robux</a>
+      </nav>
+      <div class="nav-search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b8bcc2" stroke-width="2.2">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+        </svg>
+        <input type="text" placeholder="Search" />
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="signup-btn">Sign Up</button>
+    </div>
+  </header>
+
+  <div class="background-collage"></div>
+
+  <main class="login-wrapper">
+    <div class="login-modal">
+      <h1>Login to Roblox</h1>
+
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Username/Email/Phone" autocomplete="off" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit" class="login-submit">Log In</button>
+      </form>
+
+      <a href="#" class="forgot-link">Forgot Password or Username?</a>
+
+      <div class="divider"></div>
+
+      <button class="secondary-btn">Email Me a One-Time Code</button>
+      <button class="secondary-btn">Quick Sign-in</button>
+      <button class="secondary-btn">Other sign-in options</button>
+
+      <p class="bottom-text">Don't have an account? <a href="#">Sign Up</a></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
